@@ -1,3 +1,4 @@
+* Fluent renders the Ribbon interface
 * Screenshots are taken through Gdi32.dll
 * Cursor captured through User32.dll  
 * Cursor is merged on Screenshot using System.Drawing.Graphics  
