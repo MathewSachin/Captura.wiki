@@ -3,37 +3,47 @@
 
 ##BackStage - File Menu
 -----------------------------------------------------------------------------------
+####Dashboard
+Manage Input and Output Providers
+* Refresh [CAPTURE] - Refreshes the Encoders, Audio Devices and Open Windows.
+* Video Source Window - The Window which is Captured.  
+[Desktop] - Capture the entire Screen
+[No Video] - Use for Audio Alone Captures. This Generates a `.wav` file.
+* Audio Capture Devices - Specify the Audio Device for Capture. Use [No Sound] for Video Alone Capture. Loopback Devices are marked by `(Loopback)`.
+* Video Encoder - Select the Encoder used to encode the Video
+
+####Recent
 * Last - View the last Captured file. Enabled only when you have Captured something.
-* About - Just a note about the Author
-* Exit - Exit the App
+* Output Folder - Open the Output Folder
+
+####Close - Exit the App
 
 ##Tabs
 -----------------------------------------------------------------------------------
-
 ###Home
 * Minimise On Capture Start [SETTING]
-* Refresh [CAPTURE] - Refreshes the Encoders, AudioDevices and Open Windows.
 * Start Delay - Specify the time in milliseconds after which the Capture actually Starts.
 * Capture Duration - Specify the time in seconds after which the Capture automatically Stops.
-* RegionSelector [CAPTURE] - Shows a Transparent Window which can be used to Capture an arbitrary region. Can be set from `Window` Tab
-* BackgroundColor - The Background color in ScreenShots and Video during Specific Window Capture. Use `No Color` for Transparent Background.
+* Use SystemTray - App Minimizes to SystemTray instead of TaskBar
 
 ##ScreenShot
 * SaveTo: Clipboard or Disk - Specify where ScreenShots are Saved. The OutputPath TextBox above Status is the Disk Path.
-
-##Window
-Specify the Window to Capture. [CAPTURE]  
-[Desktop] - Capture the entire Screen
-[No Video] - Use for Audio Alone Captures. This Generates a `.wav` file.
+* File Format - Specify the FileFormat in which the ScreenShot is saved. Use Png to preserve Transparency
+* Use DWM - Uncheck to Prevent Use of DWM in Capturing Specific Windows. DWM Enables to Capture a Window Totally Alone with its Border and Shadows while retaining Transparency.
+* Do Resize - Resize the Captured Window
+    * Width: Resize to Width
+    * Height: Resize to Height
 
 ##Audio
-* Devices - Specify the Audio Device for Capture. Use [No Sound] for Video Alone Capture. Loopback Devices are marked by `(Loopback)`.
 * Encode - Apply Lame Mp3 Encoding on the Captured Audio.
 * Stereo - Capture Stereo. Else Capture Mono.
-* Slider (Audio Quality) - Set the Ecoded Audio Quality.
+* Quality - Set the Ecoded Audio Quality.
 
 ##Video
 * Frame Rate - Set the number of Frames to be Captured per Second. The Number actually Captured is limited by the System Performance. Don't set this value too high.
 * Quality - A value between 1 and 100 specifying the Video Quality. Optimally: 70.
 * IncludeCursor [CAPTURE] [SETTING] - Specify whether to include the Mouse Cursor in the ScreenCast
-* Encoder - Select the Encoder used to encode the Video
+* RegionSelector [CAPTURE] - Shows a Transparent Window which can be used to Capture an arbitrary region. Can be set from `Window` Tab
+* BackgroundColor - The Background color in ScreenShots and Video during Specific Window Capture. Use `No Color` for Transparent Background.
+* Capture Mouse Clicks - Capture Mouse Clicks as Circles in the Video
+* Capture Keystrokes - Capture Keystrokes, shown of TopLeft corner of Screen
