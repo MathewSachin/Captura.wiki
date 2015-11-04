@@ -7,9 +7,11 @@
 Manage Input and Output Providers
 * Refresh [CAPTURE] - Refreshes the Encoders, Audio Devices and Open Windows.
 * Video Source Window - The Window which is Captured.  
-[Desktop] - Capture the entire Screen
-[No Video] - Use for Audio Alone Captures. This Generates a `.wav` file.
-* Audio Capture Devices - Specify the Audio Device for Capture. Use [No Sound] for Video Alone Capture. Loopback Devices are marked by `(Loopback)`.
+    * [Desktop] - Capture the entire Screen
+    * [No Video] - Use for Audio Alone Captures. This Generates a `.wav` file.
+* Audio Capture Devices - Specify the Audio Device for Capture. 
+    * Use [No Sound] for Video Alone Capture.
+    * Loopback Devices are marked by `(Loopback)`.
 * Video Encoder - Select the Encoder used to encode the Video
 
 ####Recent
