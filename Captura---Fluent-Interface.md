@@ -13,18 +13,23 @@ Manage Input and Output Providers
 * Video Encoder - Select the Encoder used to encode the Video
 
 ####Recent
-* Last - View the last Captured file. Enabled only when you have Captured something.
 * Output Folder - Open the Output Folder
+* View the files Captured in the Current Session.
 
 ####Close - Exit the App
 
 ##Tabs
 -----------------------------------------------------------------------------------
 ###Home
-* Minimise On Capture Start [SETTING]
+* Minimise 
+    * On Capture Start [SETTING] - App Minimizes to Taskbar on Capture Start. Useful if you don't want Captura to be recorded.
+    * To SystemTray - App Minimizes to SystemTray instead of TaskBar
 * Start Delay - Specify the time in milliseconds after which the Capture actually Starts.
 * Capture Duration - Specify the time in seconds after which the Capture automatically Stops.
-* Use SystemTray - App Minimizes to SystemTray instead of TaskBar
+* Audio
+    * Encode - Apply Lame Mp3 Encoding on the Captured Audio.
+    * Stereo - Capture Stereo. Else Capture Mono.
+    * Quality - Set the Ecoded Audio Quality.
 
 ##ScreenShot
 * SaveTo: Clipboard or Disk - Specify where ScreenShots are Saved. The OutputPath TextBox above Status is the Disk Path.
@@ -33,11 +38,6 @@ Manage Input and Output Providers
 * Do Resize - Resize the Captured Window
     * Width: Resize to Width
     * Height: Resize to Height
-
-##Audio
-* Encode - Apply Lame Mp3 Encoding on the Captured Audio.
-* Stereo - Capture Stereo. Else Capture Mono.
-* Quality - Set the Ecoded Audio Quality.
 
 ##Video
 * Frame Rate - Set the number of Frames to be Captured per Second. The Number actually Captured is limited by the System Performance. Don't set this value too high.
