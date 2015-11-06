@@ -5,7 +5,7 @@
 ##BackStage - File Menu
 -----------------------------------------------------------------------------------
 ####Dashboard
-![Dashboard ScreenShot](https://github.com/MathewSachin/Captura/blob/Resources/ScreenShots/Dashboard.png)
+![Dashboard ScreenShot](https://github.com/MathewSachin/Captura/blob/Resources/ScreenShots/Dashboard.png)  
 Manage Input and Output Providers
 * Refresh [CAPTURE] - Refreshes the Encoders, Audio Devices and Open Windows.
 * Video Source Window - The Window which is Captured.  
