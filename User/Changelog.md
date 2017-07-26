@@ -1,5 +1,28 @@
 ## v5.0.0
 
+- Include Cursor cannot be changed during capture.
+- Tabbed Configure page with Hotkeys and Extras embedded.
+- Number Boxes to specify size of Region Selector.
+- Default hotkeys made simpler.
+- Authenticated Proxy support.
+- Added a Dark Theme.
+- Settings saved in `APPDATA/Captura/Settings.json`. Recent Items and Hotkeys saved in separate files.
+- **fix:** Variable Frame Rate Gif delay between frames.
+- **fix:** Pausing with Variable Frame Rate Gif.
+- **fix:** Region highlight borders not cleared after snapping.
+- Shows error when unable to register hotkeys on start.
+- Copy as Path option on Recent Items.
+- Added support for using **Desktop Duplication API**.
+- Removed Folder Writer due to high system resource consumption.
+- Dropped frames are compensated with duplicated frames.
+- MessageBox shown and Log file created on crash.
+- Update Check
+
+## Console
+- **fix:** Video dimensions made even when capturing region from console.
+- **fix:** Error running console with input redirected.
+- **fix:** Use culture invariant string to represent region rectangle in console.
+
 #### ScreenShots
 - ScreenShot Save Location and Format options on Main Tab.
 - Support for uploading ScreenShots to **Imgur**.
@@ -12,27 +35,6 @@
 - FFMpeg is always shown in encoders list.
 - A message with actions to take shown when trying to use FFMpeg in its absence.
 - FFMpeg is the default encoder.
-
-- Include Cursor cannot be changed during capture.
-- Tabbed Configure page with Hotkeys and Extras embedded.
-- Number Boxes to specify size of Region Selector.
-- Default hotkeys made simpler.
-- Authenticated Proxy support.
-- Added a Dark Theme.
-- Settings saved in `APPDATA/Captura/Settings.json`. Recent Items and Hotkeys saved in separate files.
-- **fix:** Variable Frame Rate Gif delay between frames.
-- **fix:** Pausing with Variable Frame Rate Gif.
-- **fix:** Video dimensions made even when capturing region from console.
-- **fix:** Error running console with input redirected.
-- **fix:** Use culture invariant string to represent region rectangle in console.
-- **fix:** Region highlight borders not cleared after snapping.
-- Shows error when unable to register hotkeys on start.
-- Copy as Path option on Recent Items.
-- Added support for using **Desktop Duplication API**.
-- Removed Folder Writer due to high system resource consumption.
-- Dropped frames are compensated with duplicated frames.
-- MessageBox shown and Log file created on crash.
-- Update Check
 
 #### Change in Audio/Video Sources
 - **[Desktop]** under **Window** changed to **Full Screeb** under **Screen**.
