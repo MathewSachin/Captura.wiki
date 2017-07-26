@@ -18,7 +18,7 @@
 - MessageBox shown and Log file created on crash.
 - Update Check
 
-## Console
+#### Console
 - **fix:** Video dimensions made even when capturing region from console.
 - **fix:** Error running console with input redirected.
 - **fix:** Use culture invariant string to represent region rectangle in console.
