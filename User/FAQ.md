@@ -19,6 +19,10 @@ NFS Most Wanted 2012                        | OK
 Burnout Paradise Ultimate Box               | OK
 Resident Evil 7                             | OK
 
+## Captura runs out of resources during recording
+It may be possible that the recording is not working as fast you expect.
+Trying a lower framerate might fix this problem.
+
 ## Why is Recorded Video of the size of entire screen when I capture a specific Window?
 When capturing a specific Window, there is a possibility of that Window being moved or resized.
 The video size must be big enough to encorporate resizing.
