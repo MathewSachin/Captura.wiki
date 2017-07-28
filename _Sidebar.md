@@ -13,11 +13,9 @@
 
 ---
 
-**[Manual](Manual)**
+**Manual**
 
-- [Main Tab](Main-Tab)
-- [Hotkeys](Hotkeys)
-- [System Tray](System-Tray)
-- [Webcam](Webcam)
 - [Command Line Usage](Command-line)
+- [Hotkeys](Hotkeys)
 - [Region Capture](Region)
+- [System Tray](System-Tray)
