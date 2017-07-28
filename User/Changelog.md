@@ -1,11 +1,8 @@
 ## v5.0.0
 
 - Include Cursor cannot be changed during capture.
-- Tabbed Configure page with Hotkeys and Extras embedded.
-- Number Boxes to specify size of Region Selector.
 - Default hotkeys made simpler.
 - Authenticated Proxy support.
-- Added a Dark Theme.
 - Settings saved in `APPDATA/Captura/Settings.json`. Recent Items and Hotkeys saved in separate files.
 - **fix:** Variable Frame Rate Gif delay between frames.
 - **fix:** Pausing with Variable Frame Rate Gif.
@@ -18,6 +15,18 @@
 - MessageBox shown and Log file created on crash.
 - Update Check
 
+#### UI
+- Tabbed Configure page with Hotkeys and Extras embedded.
+- Number Boxes to specify size of Region Selector.
+- Added a Dark Theme.
+
+#### Change in Audio/Video Sources
+- **[Desktop]** under **Window** changed to **Full Screeb** under **Screen**.
+- **Screen** kind is always visible.
+- **No Video** renamed to **Only Audio**.
+- **Audio alone Codecs** shown under **Only Audio** source.
+- **WebCam** is selected on the Main Window.
+
 #### Console
 - **fix:** Video dimensions made even when capturing region from console.
 - **fix:** Error running console with input redirected.
@@ -29,19 +38,12 @@
 - Option to hide MainWindow on **Full Screen** ScreenShot.
 
 #### FFMpeg
+- FFMpeg is the default encoder.
 - Audio and Video muxed in Realtime in FFMpeg capture.
 - Added FFMpeg Downloader.
 - Added FFMpeg HEVC Intel QSV encoder.
 - FFMpeg is always shown in encoders list.
 - A message with actions to take shown when trying to use FFMpeg in its absence.
-- FFMpeg is the default encoder.
-
-#### Change in Audio/Video Sources
-- **[Desktop]** under **Window** changed to **Full Screeb** under **Screen**.
-- **Screen** kind is always visible.
-- **No Video** renamed to **Only Audio**.
-- **Audio alone Codecs** shown under **Only Audio** source.
-- **WebCam** is selected on the Main Window.
 
 ## v4.2.2
 **Fix:** Error notification after continuous recordings.

@@ -12,10 +12,14 @@ Service | Environment Variable
 --------|----------------------
 Imgur   | `imgur_client_id`
 
+Api Keys are overwritten when AppVeyor creates a release.
+
 ## Audio
 Download [BASS Audio library](http://www.un4seen.com/download.php?bass24) and [BASSmix](http://www.un4seen.com/download.php?bassmix24).
 
 `bass.dll` and `bassmix.dll` (x86 versions, since Capture runs in `Prefer32Bit` mode) need to be placed in the same directory as `Captura.exe`.
+
+These are automatically included in releases.
 
 ## FFMpeg
 FFMpeg can be downloaded from within the app.
