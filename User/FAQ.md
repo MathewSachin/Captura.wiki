@@ -23,18 +23,6 @@ Resident Evil 7                             | OK
 It may be possible that the recording is not working as fast you expect.
 Trying a lower framerate might fix this problem.
 
-## Why is Recorded Video of the size of entire screen when I capture a specific Window?
-When capturing a specific Window, there is a possibility of that Window being moved or resized.
-The video size must be big enough to encorporate resizing.
-So, it is kept of the size of the entire screen.
-
-If it's really necessary to keep the video of the size of the window, follow:
-
-- Select `Region` as Video Source type instead of `Window`.
-- Click on hold `Snap to Window` button on upper left of Region Selector.
-- Drag and release on the Window to be captured.
-- Start capture
-
 ## Why does the captured video playback very fast? ([#44](https://github.com/MathewSachin/Captura/issues/44))
 This may happen if frames are not being captured as fast as the framerate set.
 Try a lower value of framerate, 15fps would always work.
