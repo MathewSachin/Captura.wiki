@@ -1,3 +1,5 @@
+There may be minor variations from the current version of the app.
+
 ![Main](http://i.imgur.com/syPGnSd.png)
 
 ## Dark Theme
