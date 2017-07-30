@@ -34,13 +34,3 @@ There are solutions like Fraps, Dxtory, OBS, and NVidia Share which provide 60fp
 Starting from v5.0.0, Captura duplicates frames to compensate for dropped ones.
 So, this problem might not occur.
 But, if you see high increase in CPU/Memory/Disk usage, try a lower frame rate.
-
-## Can I capture the User Account Control (UAC) screen? ([#31](https://github.com/MathewSachin/Captura/issues/31))
-No. Not directly.
-
-#### There's a workaround for this:
-1. Run `gpedit.msc`
-2. Navigate to `Computer Configuration\Windows Settings\Security Settings\Local Policies\SecurityOptions`.
-3. Change **User Account Control: Switch to the secure desktop when prompting for elevation** to **Disabled**.
-
-Undo this change after the screenshot, because it makes the system less secure!
