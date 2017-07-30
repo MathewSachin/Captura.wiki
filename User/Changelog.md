@@ -19,6 +19,9 @@
 - Tabbed Configure page with Hotkeys and Extras embedded.
 - Number Boxes to specify size of Region Selector.
 - Added a Dark Theme.
+- Removed Minimize to Tray checkbox.
+- Removed selection of Topbar color.
+- Added a Minimize to Tray button.
 
 #### Change in Audio/Video Sources
 - **[Desktop]** under **Window** changed to **Full Screeb** under **Screen**.
@@ -26,6 +29,7 @@
 - **No Video** renamed to **Only Audio**.
 - **Audio alone Codecs** shown under **Only Audio** source.
 - **WebCam** is selected on the Main Window.
+- Window recording is of the initial size of window. Any resizing of the window is scaled to fit.
 
 #### Console
 - **fix:** Video dimensions made even when capturing region from console.
