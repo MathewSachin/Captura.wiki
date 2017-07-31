@@ -19,18 +19,9 @@ NFS Most Wanted 2012                        | OK
 Burnout Paradise Ultimate Box               | OK
 Resident Evil 7                             | OK
 
-## Captura runs out of resources during recording
-It may be possible that the recording is not working as fast you expect.
-Trying a lower framerate might fix this problem.
-
-## Why does the captured video playback very fast? ([#44](https://github.com/MathewSachin/Captura/issues/44))
+## Captura runs out of resources (high memory/CPU/disk usage) during recording
 This may happen if frames are not being captured as fast as the framerate set.
 Try a lower value of framerate, 15fps would always work.
 We admit that the technology employed in Captura is not fast.
 
 There are solutions like Fraps, Dxtory, OBS, and NVidia Share which provide 60fps recordings, but the technologies they use are complicated.
-
-**Edit:**
-Starting from v5.0.0, Captura duplicates frames to compensate for dropped ones.
-So, this problem might not occur.
-But, if you see high increase in CPU/Memory/Disk usage, try a lower frame rate.
