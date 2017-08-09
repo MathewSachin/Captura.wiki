@@ -1,6 +1,8 @@
 Added a new Console app project: `Captura.Console` which generates `captura.exe`.  
 The original WPF project generates `captura.ui.exe`.  
 
+> Command-line support is available only for Portable installation.
+
 We use the [CommandLineParser](https://nuget.org/packages/CommandLineParser) NuGet package.
 
 The console projects uses default settings with a few modifications and does not save settings.

@@ -8,16 +8,20 @@ Captura captures Screen/WebCam/Audio.
 - Include WebCam in Screen capture.
 - Include Audio from Microphone and/or Speaker Output.
 - Include Mouse Cursor, Mouse Clicks and Keystrokes.
-- Supports Command-line usage.
 - Upload ScreenShots to [Imgur](https://imgur.com/).
 - Support system-wide Hotkeys.
 
 ## Installation
-Captura does not have an installer. Download the Zip file, unzip it, done.
+Download and run the `Setup.exe` for the latest release from [here](https://github.com/MathewSachin/Captura/releases/latest).
 
-Get the latest release [here](https://github.com/MathewSachin/Captura/releases/latest).
+For portable installation, download `Captura-Release.zip`, unzip it, done.
+Command-line support is available only for Portable installation.
 
-Things are even simpler if you use Chocolatey. Just type `choco install captura -y` in your terminal.
+Things are even simpler if you use Chocolatey.
+Just type `choco install captura -y` in your terminal.
+`choco upgrade` command is not used for updating.
+
+The app supports Automatic updating which can be enabled in `Configure | Extras`.
 
 Want [Dev Builds](CI)?
 
