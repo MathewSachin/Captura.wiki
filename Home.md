@@ -1,8 +1,6 @@
 # Captura
 Captura captures Screen/WebCam/Audio.
 
-> # THIS WIKI IS FOR v5.0.0 WHICH IS STILL IN DEVELOPMENT, i.e. NOT RELEASED YET!
-
 ## Main Features
 - Screen, Window, Region ScreenShots and Recordings.
 - Include WebCam in Screen capture.
