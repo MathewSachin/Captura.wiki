@@ -11,6 +11,6 @@ Malayalam (India)           | ml-IN      | [Mathew Sachin](https://github.com/Ma
 - Fork the repository.
 - Create a new branch.
 - Create a copy of the `Resources.resx` file in `Captura.Core` project's `Properties` folder.
-- Rename it to `Resources.[CultureID].resx`. e.g. `Resources.en-US.resx`.
+- Rename the copy to `Resources.[CultureID].resx`. e.g. `Resources.en-US.resx`.
 - Do translation only if you know the language. Don't rely solely on some tool like Google Translate.
 - Commit, Push, Create Pull Request.
