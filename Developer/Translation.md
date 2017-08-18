@@ -2,10 +2,11 @@ Captura is localized using Culture-specific RESX files.
 
 Currently supported locales:
 
-Name                        | Culture ID | Contributor
-----------------------------|------------|-------------------------------------------------
-**English (United States)** | en-US      | [Mathew Sachin](https://github.com/MathewSachin)
-Malayalam (India)           | ml-IN      | [Mathew Sachin](https://github.com/MathewSachin)
+Name                                   | Culture ID | Contributor
+---------------------------------------|------------|-------------------------------------------------
+**English (United States)**            | en-US      | [Mathew Sachin](https://github.com/MathewSachin)
+Malayalam (India)                      | ml-IN      | [Mathew Sachin](https://github.com/MathewSachin)
+Spanish (Argentina) (**NEXT RELEASE**) | es-AR      | [KNTRO](https://github.com/KNTRO)
 
 ## Contributing Translations
 - Fork the repository.
