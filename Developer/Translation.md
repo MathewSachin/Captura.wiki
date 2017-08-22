@@ -4,9 +4,9 @@ Currently supported languages:
 
 Name                       | Language ID | Contributor
 ---------------------------|-------------|-------------------------------------------------
-**English (Default)**      | en          | [Mathew Sachin](https://github.com/MathewSachin)
+English (**Default**)      | en          | [Mathew Sachin](https://github.com/MathewSachin)
 Malayalam                  | ml          | [Mathew Sachin](https://github.com/MathewSachin)
-Spanish (**NEXT RELEASE**) | es          | [KNTRO](https://github.com/KNTRO)
+Spanish (**NEXT RELEASE**) | es          | [KNTRO](https://github.com/KNTRO) and [Jhovany200](https://github.com/Jhovany200)
 
 ## Contributing Translations
 - Fork the repository.
