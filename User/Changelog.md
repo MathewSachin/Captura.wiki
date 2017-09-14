@@ -1,3 +1,7 @@
+## v5.0.1
+- Added Spanish Translation.
+- Translations don't specify the country.
+
 ## v5.0.0
 
 - Include Cursor cannot be changed during capture.
