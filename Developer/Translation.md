@@ -8,6 +8,14 @@ English (**Default**)      | en          | [Mathew Sachin](https://github.com/Ma
 Malayalam                  | ml          | [Mathew Sachin](https://github.com/MathewSachin)
 Spanish                    | es          | [KNTRO](https://github.com/KNTRO) and [Jhovany200](https://github.com/Jhovany200)
 
+Next Release:
+
+Name      | Language ID | Contributor
+----------|-------------|-------------------------------------------------
+Portugese | pt          | [igorruckert](https://github.com/igorruckert)
+Russian   | ru          | [rvgulyaev](https://github.com/rvgulyaev)
+
+
 ## Contributing Translations
 - Fork the repository.
 - Create a new branch.
