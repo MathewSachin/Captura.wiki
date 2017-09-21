@@ -24,3 +24,9 @@ Russian   | ru          | [rvgulyaev](https://github.com/rvgulyaev)
 - Rename the copy to `Resources.[Language ID].resx`. e.g. `Resources.en.resx`.
 - Do translation only if you know the language. Don't rely solely on some tool like Google Translate.
 - Commit, Push, Create Pull Request.
+
+## If you don't have Visual Studio
+- Copy the `Resources.resx` file in `src/Captura.Core/Properties` folder.
+- Rename the copy to `Resources.[Language ID].resx`. e.g. `Resources.en.resx`.
+- Commit, Push, Create Pull Request.
+- We will edit your pull request to solve the problem.
