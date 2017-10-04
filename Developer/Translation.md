@@ -14,6 +14,7 @@ Name      | Language ID | Contributor
 ----------|-------------|-------------------------------------------------
 Portugese | pt          | [igorruckert](https://github.com/igorruckert)
 Russian   | ru          | [rvgulyaev](https://github.com/rvgulyaev)
+Italian   | it          | [simocosimo](https://github.com/simocosimo)
 
 
 ## Contributing Translations
