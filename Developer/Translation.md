@@ -10,12 +10,13 @@ Spanish                    | es          | [KNTRO](https://github.com/KNTRO) and
 
 Next Release:
 
-Name      | Language ID | Contributor
-----------|-------------|-------------------------------------------------
-Portugese | pt          | [igorruckert](https://github.com/igorruckert)
-Russian   | ru          | [rvgulyaev](https://github.com/rvgulyaev)
-Italian   | it          | [simocosimo](https://github.com/simocosimo)
-German    | de          | [flxn](https://github.com/flxn)
+Name       | Language ID | Contributor
+-----------|-------------|-------------------------------------------------
+Portugese  | pt          | [igorruckert](https://github.com/igorruckert)
+Russian    | ru          | [rvgulyaev](https://github.com/rvgulyaev)
+Italian    | it          | [simocosimo](https://github.com/simocosimo)
+German     | de          | [flxn](https://github.com/flxn)
+Indonesian | id          | [TheFaR8](https://github.com/TheFaR8)
 
 
 ## Contributing Translations
