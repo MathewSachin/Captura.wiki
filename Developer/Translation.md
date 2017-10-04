@@ -20,6 +20,7 @@ Indonesian | id          | [TheFaR8](https://github.com/TheFaR8)
 Ukranian   | uk          | [Marusyk](https://github.com/Marusyk)
 Hebrew     | he          | [yotam180](https://github.com/yotam180)
 Swedish    | sv          | [Arrowfan](https://github.com/Arrowfan)
+Arabic     | ar          | [mohi-othman](https://github.com/mohi-othman)
 
 ## Contributing Translations
 - Fork the repository.
