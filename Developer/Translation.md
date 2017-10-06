@@ -23,6 +23,7 @@ Swedish    | sv          | [Arrowfan](https://github.com/Arrowfan)
 Arabic     | ar          | [mohi-othman](https://github.com/mohi-othman)
 Dutch      | nl          | [demichiel](https://github.com/demichiel)
 Polish     | pl          | [j4nw](https://github.com/j4nw)
+French     | fr          | [baptistecolin](https://github.com/baptistecolin)
 
 ## Contributing Translations
 - Fork the repository.
