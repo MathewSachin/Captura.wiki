@@ -12,32 +12,35 @@ Next Release:
 
 Name       | Language ID | Contributor
 -----------|-------------|-------------------------------------------------
-Portugese  | pt          | [igorruckert](https://github.com/igorruckert)
-Russian    | ru          | [rvgulyaev](https://github.com/rvgulyaev)
-Italian    | it          | [simocosimo](https://github.com/simocosimo)
-German     | de          | [flxn](https://github.com/flxn)
-Indonesian | id          | [TheFaR8](https://github.com/TheFaR8)
-Ukranian   | uk          | [Marusyk](https://github.com/Marusyk)
-Hebrew     | he          | [yotam180](https://github.com/yotam180)
-Swedish    | sv          | [Arrowfan](https://github.com/Arrowfan)
 Arabic     | ar          | [mohi-othman](https://github.com/mohi-othman)
+Danish     | da          | [Martin4ndersen](https://github.com/Martin4ndersen)
+German     | de          | [flxn](https://github.com/flxn)
+Finnish    | fi          | [Mknsri](https://github.com/Mknsri)
+French     | fr          | [baptistecolin](https://github.com/baptistecolin)
+Hebrew     | he          | [yotam180](https://github.com/yotam180)
+Indonesian | id          | [TheFaR8](https://github.com/TheFaR8)
+Italian    | it          | [simocosimo](https://github.com/simocosimo)
 Dutch      | nl          | [demichiel](https://github.com/demichiel)
 Polish     | pl          | [j4nw](https://github.com/j4nw)
-French     | fr          | [baptistecolin](https://github.com/baptistecolin)
-Finnish    | fi          | [Mknsri](https://github.com/Mknsri)
-Danish     | da          | [Martin4ndersen](https://github.com/Martin4ndersen)
+Portugese  | pt          | [igorruckert](https://github.com/igorruckert)
+Russian    | ru          | [rvgulyaev](https://github.com/rvgulyaev)
+Swedish    | sv          | [Arrowfan](https://github.com/Arrowfan)
+Ukranian   | uk          | [Marusyk](https://github.com/Marusyk)
 
-## Contributing Translations
-- Fork the repository.
-- Create a new branch.
-- **Open Visual Studio**.
+## Guidelines
+- Do translation only if you know the language. Don't rely solely on some tool like Google Translate.
+- Once you contribute translations, you'll have to review any changes to them in future.
+
+## Contributing
+
+### I have Visual Studio
+- Open Visual Studio.
 - In Visual Studio, Create a copy of the `Resources.resx` file in `Captura.Core` project's `Properties` folder.
 - Rename the copy to `Resources.[Language ID].resx`. e.g. `Resources.en.resx`.
-- Do translation only if you know the language. Don't rely solely on some tool like Google Translate.
-- Commit, Push, Create Pull Request.
+- Send Pull Request.
 
-## If you don't have Visual Studio
+### I don't have Visual Studio
 - Copy the `Resources.resx` file in `src/Captura.Core/Properties` folder.
 - Rename the copy to `Resources.[Language ID].resx`. e.g. `Resources.en.resx`.
-- Commit, Push, Create Pull Request.
+- Send Pull Request.
 - We will edit your pull request to solve the problem.
