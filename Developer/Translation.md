@@ -37,10 +37,12 @@ Ukranian   | uk          | [Marusyk](https://github.com/Marusyk)
 - Open Visual Studio.
 - In Visual Studio, Create a copy of the `Resources.resx` file in `Captura.Core` project's `Properties` folder.
 - Rename the copy to `Resources.[Language ID].resx`. e.g. `Resources.en.resx`.
+- Do translation in the renamed file.
 - Send Pull Request.
 
 ### I don't have Visual Studio
 - Copy the `Resources.resx` file in `src/Captura.Core/Properties` folder.
 - Rename the copy to `Resources.[Language ID].resx`. e.g. `Resources.en.resx`.
+- Do translation in the renamed file.
 - Send Pull Request.
 - We will edit your pull request to solve the problem.
