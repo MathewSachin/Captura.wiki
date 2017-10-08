@@ -25,6 +25,7 @@ Dutch      | nl          | [demichiel](https://github.com/demichiel)
 Polish     | pl          | [j4nw](https://github.com/j4nw)
 French     | fr          | [baptistecolin](https://github.com/baptistecolin)
 Finnish    | fi          | [Mknsri](https://github.com/Mknsri)
+Danish     | da          | [Martin4ndersen](https://github.com/Martin4ndersen)
 
 ## Contributing Translations
 - Fork the repository.
