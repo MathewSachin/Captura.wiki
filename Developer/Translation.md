@@ -22,10 +22,10 @@ Indonesian | id          | [TheFaR8](https://github.com/TheFaR8)
 Italian    | it          | [simocosimo](https://github.com/simocosimo)
 Dutch      | nl          | [demichiel](https://github.com/demichiel)
 Polish     | pl          | [j4nw](https://github.com/j4nw)
-Portugese  | pt          | [igorruckert](https://github.com/igorruckert)
+Portuguese | pt          | [igorruckert](https://github.com/igorruckert)
 Russian    | ru          | [rvgulyaev](https://github.com/rvgulyaev)
 Swedish    | sv          | [Arrowfan](https://github.com/Arrowfan)
-Ukranian   | uk          | [Marusyk](https://github.com/Marusyk)
+Ukrainian  | uk          | [Marusyk](https://github.com/Marusyk)
 
 ## Guidelines
 - Do translation only if you know the language. Don't rely solely on some tool like Google Translate.
