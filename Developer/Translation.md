@@ -26,6 +26,7 @@ Polish     | pl          | [j4nw](https://github.com/j4nw)
 Portuguese | pt          | [igorruckert](https://github.com/igorruckert)
 Russian    | ru          | [rvgulyaev](https://github.com/rvgulyaev)
 Swedish    | sv          | [Arrowfan](https://github.com/Arrowfan)
+Thai       | th          | [kerlos](https://github.com/kerlos)
 Ukrainian  | uk          | [Marusyk](https://github.com/Marusyk)
 
 ## Guidelines
