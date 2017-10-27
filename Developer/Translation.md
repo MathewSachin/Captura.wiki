@@ -29,6 +29,7 @@ Romanian   | ro          | [AndreeaEne](https://github.com/AndreeaEne)
 Russian    | ru          | [rvgulyaev](https://github.com/rvgulyaev)
 Swedish    | sv          | [Arrowfan](https://github.com/Arrowfan)
 Thai       | th          | [kerlos](https://github.com/kerlos)
+Turkish    | tr          | [sgbasaraner](https://github.com/sgbasaraner)
 Ukrainian  | uk          | [Marusyk](https://github.com/Marusyk)
 
 ## Guidelines
