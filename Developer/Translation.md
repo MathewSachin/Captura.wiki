@@ -13,6 +13,7 @@ Next Release:
 Name       | Language ID | Contributor
 -----------|-------------|-------------------------------------------------
 Arabic     | ar          | [mohi-othman](https://github.com/mohi-othman)
+Czech      | cs          | [nofutur3](https://github.com/nofutur3)
 Danish     | da          | [Martin4ndersen](https://github.com/Martin4ndersen)
 German     | de          | [flxn](https://github.com/flxn)
 Finnish    | fi          | [Mknsri](https://github.com/Mknsri)
