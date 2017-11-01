@@ -19,13 +19,6 @@ NFS Most Wanted 2012                        | OK
 Burnout Paradise Ultimate Box               | OK
 Resident Evil 7                             | OK
 
-## Desktop Duplication produces blank video
-This may occur on systems with integrated as well as discrete GPU.
-Run Captura on integrated graphics processor.
-
-## Webcam capture fails
-Run Captura on integrated graphics processor.
-
 ## Captura runs out of resources (high memory/CPU/disk usage) during recording
 This may happen if frames are not being captured as fast as the framerate set.
 Try a lower value of framerate, 15fps would always work.

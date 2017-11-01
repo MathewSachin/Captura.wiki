@@ -1,3 +1,35 @@
+## v6.0.0
+- Improved consistency and animations in the UI.
+- **fix:** Prevent Variable Frame Rate GIF with Desktop Duplication.
+- Improve audio-video synchronisation.
+- **fix:** Screen recording with Desktop Duplication has an extra black region.
+- **fix:** Error after recording without Desktop Duplication after trying to record with when it is not supported.
+- **fix:** Error when Region Selector is taken out of visible bounds during recording.
+- Added a simple drawing canvas.
+- **fix:** Using Screenshot resize resulted in blank images.
+- Pause recording on Sleep/Hibernate.
+
+#### Webcam
+- **fix:** Webcam preview fails when Captura is run on dedicated graphics processor.
+- Webcam drawn as overlay.
+- Added `Configure | Webcam` for position and size of Webcam overlay.
+- Opening Preview window is optional.
+- Capture image button on header.
+
+#### MouseKeyHook
+- MouseKeyHook customizations embedded in Config menu.
+- Multipliers shown for repeated keystrokes.
+- History of selected no of previous keystrokes displayed in overlay.
+- **fix:** Corrected Keystrokes Center positioning.
+
+#### Installation
+- Moving to standard type of installer where you the user has control over options.
+- Chocolatey upgrade is now used again.
+
+#### Translation
+- Language selection moved to Configure tab.
+- Added lots of translations.
+
 ## v5.0.1
 - Added Spanish Translation.
 - Translations don't specify the country.

@@ -10,20 +10,22 @@ Captura captures Screen/WebCam/Audio.
 - Support system-wide Hotkeys.
 
 ## Installation
-Download and run the `Setup.exe` for the latest release from [here](https://github.com/MathewSachin/Captura/releases/latest).
+There are a few different options for installing.
 
-For portable installation, download `Captura-Release.zip`, unzip it, done.
-Command-line support is available only for Portable installation.
+### Setuo
+Download and run `Captura-Setup.exe` for the latest release from [here](https://github.com/MathewSachin/Captura/releases/latest).
 
+### Portable
+Download and unzip `Captura-Portable.zip` for the latest release from [here](https://github.com/MathewSachin/Captura/releases/latest).
+
+### Chocolatey
 Things are even simpler if you use Chocolatey.
 Just type `choco install captura -y` in your terminal.
-`choco upgrade` command is not used for updating.
 
-The app supports Automatic updating which can be enabled in `Configure | Extras`.
+### Dev Builds
+[Dev Builds](CI) are also available.
 
-Want [Dev Builds](CI)?
-
-The settings are stored in `%APPDATA%/Captura` folder.
+The settings are stored in `%APPDATA%/Captura` folder by default. The settings folder can be customized using the `--settings` command-line argument.
 
 ## System Requirements
 - Verified on **Windows 10**. Might work on earlier versions also.

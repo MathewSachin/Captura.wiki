@@ -1,11 +1,11 @@
 Added a new Console app project: `Captura.Console` which generates `captura.exe`.  
 The original WPF project generates `captura.ui.exe`.  
 
-> Command-line support is available only for Portable installation.
-
 We use the [CommandLineParser](https://nuget.org/packages/CommandLineParser) NuGet package.
 
 The console projects uses default settings with a few modifications and does not save settings.
+
+> Command-line support is not very stable. There is a higher chance of bugs.
 
 ## Why a separate Console app?
 There are many issues related to using a WPF application as a console app.
@@ -31,6 +31,7 @@ Argument       | Description
 `--tray`       | Starts minimized to System Tray
 `--no-persist` | Don't Save any changes in Settings
 `--no-hotkey`  | Don't Register Hotkeys.
+`--settings`   | Custom settings folder
 
 e.g. Start captura minimized to tray
 
