@@ -12,7 +12,7 @@ Captura captures Screen/WebCam/Audio.
 ## Installation
 There are a few different options for installing.
 
-### Setuo
+### Setup
 Download and run `Captura-Setup.exe` for the latest release from [here](https://github.com/MathewSachin/Captura/releases/latest).
 
 ### Portable
