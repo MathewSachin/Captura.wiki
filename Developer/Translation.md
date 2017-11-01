@@ -2,16 +2,11 @@ Captura is localized using language-specific RESX files.
 
 Currently supported languages:
 
-Name                       | Language ID | Contributor
----------------------------|-------------|-------------------------------------------------
-English (**Default**)      | en          | [Mathew Sachin](https://github.com/MathewSachin)
-Malayalam                  | ml          | [Mathew Sachin](https://github.com/MathewSachin)
-Spanish                    | es          | [KNTRO](https://github.com/KNTRO) and [Jhovany200](https://github.com/Jhovany200)
-
-Next Release:
-
 Name       | Language ID | Contributor
 -----------|-------------|-------------------------------------------------
+English    | en          | [Mathew Sachin](https://github.com/MathewSachin)
+Malayalam  | ml          | [Mathew Sachin](https://github.com/MathewSachin)
+Spanish    | es          | [KNTRO](https://github.com/KNTRO) and [Jhovany200](https://github.com/Jhovany200)
 Arabic     | ar          | [mohi-othman](https://github.com/mohi-othman)
 Czech      | cs          | [nofutur3](https://github.com/nofutur3)
 Danish     | da          | [Martin4ndersen](https://github.com/Martin4ndersen)
