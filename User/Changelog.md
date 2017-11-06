@@ -1,3 +1,6 @@
+## v6.0.1
+**fix:** High memory usage when recording a specific screen.
+
 ## v6.0.0
 - Improved consistency and animations in the UI.
 - **fix:** Prevent Variable Frame Rate GIF with Desktop Duplication.
