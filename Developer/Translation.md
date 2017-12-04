@@ -36,14 +36,14 @@ Ukrainian  | uk          | [Marusyk](https://github.com/Marusyk)
 
 ### I have Visual Studio
 - Open Visual Studio.
-- In Visual Studio, Create a copy of the `en.resx` file in `Captura.Core` project's `Languages` folder.
-- Rename the copy to `[Language ID].resx` where `[Language ID]` is the ID of language you are translating into.
+- In Visual Studio, Create a copy of the `en.json` file in `Captura.Core` project's `Languages` folder.
+- Rename the copy to `[Language ID].json` where `[Language ID]` is the ID of language you are translating into.
 - Do translation in the renamed file.
 - Send Pull Request.
 
 ### I don't have Visual Studio
-- Copy the `en.resx` file in `src/Captura.Core/Languages` folder.
-- Rename the copy to `[Language ID].resx` where `[Language ID]` is the ID of language you are translating into.
+- Copy the `en.json` file in `src/Captura.Core/Languages` folder.
+- Rename the copy to `[Language ID].json` where `[Language ID]` is the ID of language you are translating into.
 - Do translation in the renamed file.
 - Send Pull Request.
 - We will edit your pull request to solve the problem.
