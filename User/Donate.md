@@ -19,4 +19,4 @@ GOFF Concepts L.L.C. | http://goffconcepts.com | $25
 
 [gratipay]: https://gratipay.com/Screna
 [patreon]: https://www.patreon.com/MathewSachin
-[paypal]: https://www.paypal.com/MathewSachin
+[paypal]: https://www.paypal.me/MathewSachin
