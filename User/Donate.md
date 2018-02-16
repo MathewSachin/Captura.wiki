@@ -16,4 +16,4 @@ Be the first one to donate!
 
 [gratipay]: https://gratipay.com/Screna
 [patreon]: https://www.patreon.com/MathewSachin
-[paypal]: https://www.paypal.com/MathewSachin
+[paypal]: https://www.paypal.me/MathewSachin
