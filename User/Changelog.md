@@ -1,3 +1,5 @@
+Please refer [here](https://github.com/MathewSachin/Captura/blob/master/docs/Changelog.md) for future Changelogs.
+
 ## v6.0.1
 **fix:** High memory usage when recording a specific screen.
 
