@@ -16,6 +16,7 @@ I'm really grateful to all the supporters for helping this project move forward.
 Name                 | Website                 | Amount
 ---------------------|-------------------------|---------
 GOFF Concepts L.L.C. | http://goffconcepts.com | $25
+George van der Ven   |                         | $10
 
 [gratipay]: https://gratipay.com/Screna
 [patreon]: https://www.patreon.com/MathewSachin
