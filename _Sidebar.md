@@ -4,7 +4,7 @@
 - [Download](https://github.com/MathewSachin/Captura/releases/latest)
 - [Installation](https://github.com/MathewSachin/Captura/blob/master/docs/Installation.md)
 - [Changelog](https://github.com/MathewSachin/Captura/blob/master/docs/Changelog.md)
-- [Donate](Donate)
+- [Donate](https://www.paypal.me/MathewSachin)
 - [FAQ](https://github.com/MathewSachin/Captura/blob/master/docs/FAQ.md)
 - [ScreenShots](https://github.com/MathewSachin/Captura/blob/master/docs/ScreenShots.md)
 
